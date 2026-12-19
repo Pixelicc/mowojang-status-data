@@ -27,3 +27,6 @@ index,key,name,group,enabled
 25,"seraph-api_seraph-api---get--session-minecraft-profile-:uuid","Seraph API - GET /session/minecraft/profile/:UUID","Seraph API",false
 26,"seraph-api_seraph-api---get--users-profiles-minecraft-:username","Seraph API - GET /users/profiles/minecraft/:username","Seraph API",false
 27,"seraph-api_seraph-api---post-----[username-uuid]","Seraph API - POST / - [username,UUID]","Seraph API",false
+28,"other-apis_mc-api---get--name-:uuid","MC API - GET /name/:UUID","Other APIs",true
+29,"other-apis_mc-api---get--profile-:uuid","MC API - GET /profile/:UUID","Other APIs",true
+30,"other-apis_mc-api---get--uuid-:name","MC API - GET /uuid/:name","Other APIs",true
